@@ -8,7 +8,7 @@ seo_title: "Julien Éclancher, osteopath in Verdun · Background"
 description: "The background of Julien Éclancher, osteopathy intern in Verdun (Montréal): training at the IEOQ, RITMA member 11364, graduating thesis on fibromyalgia."
 eyebrow: "Who I am"
 lead: "I practise at the Hakini clinic on Wellington Street, in Verdun. Here is my background, my exact title, and what it means for you."
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 faq:
   - q: "What does \"osteopathy intern\" mean?"
     a: >
@@ -43,9 +43,11 @@ One detail with practical consequences: not every insurer reimburses receipts is
 
 ## Where the profession is going
 
-On 25 March 2026 the Québec government announced that osteopathy would become the province’s 57th regulated profession. On 16 June it specified that osteopaths would be integrated into the [Ordre des chiropraticiens du Québec](https://www.ordredeschiropraticiens.ca/) rather than forming a separate order.
+On [March 25, 2026](https://www.quebec.ca/nouvelles/actualites/details/une-57e-profession-sera-encadree-le-ministre-boulet-annonce-lintegration-des-osteopathes-au-systeme-professionnel-69354), the Québec government announced plans to make osteopathy the province’s 57th regulated profession. On [June 16](https://www.quebec.ca/nouvelles/actualites/details/encadrement-des-professions-le-gouvernement-pose-un-nouveau-geste-pour-mieux-reconnaitre-les-competences-en-sante-71189), it announced that osteopaths would join the Ordre des chiropraticiens du Québec.
 
-What that will change for me is not settled yet. The transition rules, the timeline and the fate of the osteopathy intern title are still to be determined by the work under way. Until then it is the RITMA code of ethics that governs my practice.
+[Ostéopathie Québec](https://www.osteopathiequebec.ca/fr/encadrement-de-la-profession-osteopathes) expects the transition committee and its subcommittees to spend 12 to 18 months working out the details. The effective date, admission criteria and rules for interns have yet to be confirmed.
+
+For now, I continue to practise as an osteopathy intern under RITMA’s code of ethics. You can read more about [the regulation of osteopathy in Québec](/en/osteopathy/#regulation).
 
 ## A thesis about fibromyalgia
 

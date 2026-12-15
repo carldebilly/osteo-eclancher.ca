@@ -4,12 +4,12 @@ permalink: /en/chronic-conditions/
 nav_order: 1
 nav_label: "Chronic conditions"
 title: "Living with a chronic condition"
-seo_title: "Osteopathy for chronic conditions in Verdun"
-description: "Osteopathy in Verdun for pain that lasts: osteoarthritis, migraines, fibromyalgia, chronic fatigue, the tension that comes with anxiety. Alongside your medical care."
+seo_title: "Chronic pain and osteopathy in Verdun · Julien Éclancher"
+description: "Living with chronic pain, fibromyalgia or osteoarthritis? Learn how I adapt osteopathy sessions in Verdun to complement your medical care."
 eyebrow: "Reasons for consulting"
 lead: "Pain that has been there for years is not approached like a stiff neck from last week. The goal shifts: gaining comfort and room to move, session after session."
 date: 2026-09-06
-last_modified_at: 2026-09-06
+last_modified_at: 2026-12-14
 byline: true
 schema_condition:
   name: "Chronic pain"
@@ -40,11 +40,11 @@ faq:
       No, you can book directly. Bring your medication list and any recent test results you have.
 ---
 
-## A different goal
+## How does osteopathy fit into chronic pain care? {#a-different-goal}
 
-With recent pain, the body is repairing and osteopathy supports that. In a chronic situation the repair finished long ago, but the system keeps protecting an area: surrounding muscles stay tight, movements get avoided, breathing shortens. That whole structure built up around the original problem is what the work addresses.
+When pain persists, I start by asking how it affects your day. If your back hurts after ten minutes in the car, what matters to you might be getting to your children’s school to pick them up.
 
-So I am not chasing the disappearance of a symptom. I am looking with you for the concrete places where you can win back some room: sleeping better, holding a position longer, doing again something you had given up.
+That gives us something specific to track. We look at how you sit, which movements bother you and what you’ve already tried. If you come back, I’ll ask how the drive went.
 
 Osteopathy does not replace your medical care, and it does not allow me to make a diagnosis. It is added to what your care team provides.
 
@@ -66,7 +66,7 @@ The stiffness around it does depend on muscles, fascia and how neighbouring join
 
 Widespread pain, fatigue, sleep that no longer restores, sensitivity to touch. The session is then calibrated differently: lighter, with breaks.
 
-It is the subject of my graduating thesis, and it needed a page of its own: [osteopathy and fibromyalgia](/en/chronic-conditions/fibromyalgia/).
+I’m writing my thesis on fibromyalgia. On the [osteopathy and fibromyalgia page](/en/chronic-conditions/fibromyalgia/), I explain how I adapt sessions and discuss [recommended fibromyalgia treatments](/en/chronic-conditions/fibromyalgia/#treatments).
 
 ## Headaches and recurring migraines
 

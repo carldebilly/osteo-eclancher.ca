@@ -2,16 +2,16 @@
 ref: anxiety
 permalink: /en/anxiety-and-tension/
 title: "Anxiety, tension and osteopathy"
-seo_title: "Anxiety and tension · Osteopathy appointments in Verdun"
+seo_title: "Osteopathy in Verdun · Anxiety and muscle tension"
 description: "Clenched jaw, stiff neck, tight shoulders? Gentle osteopathy in Verdun, focused on physical tension and adapted to your pace."
 eyebrow: "Understanding an appointment"
 lead: "A clenched jaw, a stiff neck, tight shoulders? A session starts with listening, then agreeing together on movements and pace."
 date: 2026-11-05
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-14
 byline: true
 ---
 
-## When tension takes up space
+## What does stress-related muscle tension feel like? {#when-tension-takes-up-space}
 
 Your jaw stays clenched, your neck feels stiff, your shoulders creep upwards. Some people living with anxiety also describe shallow breathing or difficulty sleeping. These sensations can have several causes; they do not establish an anxiety disorder.
 

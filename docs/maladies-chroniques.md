@@ -4,12 +4,12 @@ permalink: /maladies-chroniques/
 nav_order: 1
 nav_label: "Maladies chroniques"
 title: "Vivre avec une maladie chronique"
-seo_title: "Ostéopathie et maladies chroniques à Verdun"
-description: "Ostéopathie à Verdun pour les douleurs qui durent : arthrose, migraines, fibromyalgie, fatigue chronique, tensions liées à l’anxiété. En complément du suivi médical."
+seo_title: "Douleur chronique et ostéopathie à Verdun · Julien Éclancher"
+description: "Douleur chronique, fibromyalgie ou arthrose ? Découvrez comment j’adapte les séances d’ostéopathie à Verdun en complément de votre suivi médical."
 eyebrow: "Motifs de consultation"
 lead: "Une douleur installée depuis des années ne se travaille pas comme un torticolis de la semaine dernière. L’objectif change : gagner du confort et de la marge de manœuvre, séance après séance."
 date: 2026-09-06
-last_modified_at: 2026-09-06
+last_modified_at: 2026-12-14
 byline: true
 schema_condition:
   name: "Douleur chronique"
@@ -42,11 +42,11 @@ faq:
       compte rendu de vos examens récents si vous en avez.
 ---
 
-## Un objectif différent
+## Quelle place pour l’ostéopathie en cas de douleur chronique ? {#un-objectif-différent}
 
-Dans une douleur récente, le corps est en train de réparer et l’ostéopathie accompagne ce mouvement. Dans une situation chronique, la réparation est terminée depuis longtemps, mais le système continue de protéger une zone : les muscles autour restent serrés, les gestes s’évitent, la respiration se raccourcit. C’est cet ensemble installé autour du problème initial qui devient le terrain de travail.
+Quand une douleur persiste, je vous demande d’abord ce qu’elle change dans votre journée. Si votre dos vous fait mal après dix minutes en voiture, ce qui compte pour vous, c’est peut-être de pouvoir aller chercher vos enfants à l’école.
 
-Je ne cherche donc pas la disparition du symptôme. Je cherche avec vous les points concrets où vous pouvez récupérer de la marge : dormir mieux, tenir une position plus longtemps, refaire un geste que vous aviez abandonné.
+C’est un repère que nous pouvons suivre ensemble. Nous regardons comment vous vous installez, quels mouvements vous gênent et ce que vous avez déjà essayé. Si vous revenez, je vous demanderai comment s’est passé le trajet.
 
 L’ostéopathie ne remplace pas votre suivi médical, et elle ne me permet pas de poser un diagnostic. Elle vient s’ajouter à ce que votre équipe soignante met en place.
 
@@ -68,7 +68,7 @@ La raideur qui l’accompagne, en revanche, dépend aussi des muscles, des fasci
 
 Douleurs diffuses, fatigue, sommeil qui ne répare plus, sensibilité au toucher. La séance se calibre alors autrement : plus légère, avec des pauses.
 
-C’est le sujet de mon mémoire de finissant, et cela demandait sa propre page : [ostéopathie et fibromyalgie](/maladies-chroniques/fibromyalgie/).
+C’est le sujet du mémoire que je rédige. Sur la page [ostéopathie et fibromyalgie](/maladies-chroniques/fibromyalgie/), je décris les adaptations possibles en séance et [les traitements recommandés pour la fibromyalgie](/maladies-chroniques/fibromyalgie/#traitements).
 
 ## Maux de tête et migraines récurrentes
 

@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Xml.Linq;
 using Site.Tests.Support;
 using Xunit;
 
@@ -53,6 +54,54 @@ public sealed class JsonLdTests
 		var expectedLanguage = url.StartsWith("/en/", StringComparison.Ordinal) ? "en" : "fr";
 
 		Assert.Contains($"/BookingWidget/{expectedLanguage}", bookingUrl, StringComparison.Ordinal);
+	}
+
+	[Fact(DisplayName = "Every published page has a single revision date matching the sitemap")]
+	public void Given_published_pages_When_reading_the_sitemap_Then_revision_dates_match()
+	{
+		var sitemap = XDocument.Parse(SiteOutput.ReadOrNull("sitemap.xml")!);
+		XNamespace ns = "http://www.sitemaps.org/schemas/sitemap/0.9";
+		var dates = sitemap.Descendants(ns + "url").ToDictionary(
+			entry => new Uri(entry.Element(ns + "loc")!.Value).AbsolutePath,
+			entry => entry.Element(ns + "lastmod")?.Value.Split('T')[0]);
+
+		foreach (var source in SourcePage.All().Where(page => page.Ref is not null && page.InSitemap))
+		{
+			var modified = source.FrontMatter["last_modified_at"]?.ToString();
+			Assert.True(DateOnly.TryParseExact(modified, "yyyy-MM-dd", out _), source.RelativePath);
+			Assert.Equal(modified, dates[source.Permalink!]);
+		}
+	}
+
+	[Theory(DisplayName = "Signed pages agree on authorship, page type and dates across HTML and JSON-LD")]
+	[MemberData(nameof(SiteOutput.IndexablePageUrls), MemberType = typeof(SiteOutput))]
+	public void Given_a_signed_page_When_reading_its_metadata_Then_the_dates_and_author_agree(string url)
+	{
+		var source = SourcePage.All().Single(page => page.Permalink == url);
+		if (!Rules.HealthPageRefs.Contains(source.Ref!) && source.Ref != "osteopathy")
+		{
+			return;
+		}
+
+		var document = SiteOutput.Parse(SiteOutput.FileFor(url));
+		var canonical = document.QuerySelector("link[rel=canonical]")!.GetAttribute("href");
+		var blocks = BlocksIn(url).Select(block => block.RootElement).ToList();
+		var page = Assert.Single(blocks, block =>
+			block.TryGetProperty("@type", out var type) && type.ToString() is "WebPage" or "MedicalWebPage");
+		var medical = source.Ref is "chronic" or "fibromyalgia-resources";
+		Assert.Equal(medical ? "MedicalWebPage" : "WebPage", page.GetProperty("@type").GetString());
+		Assert.Equal(medical, page.TryGetProperty("about", out _));
+		Assert.Equal(canonical, page.GetProperty("url").GetString());
+		var person = Assert.Single(blocks, block =>
+			block.TryGetProperty("@type", out var type) && type.ToString() == "Person");
+		Assert.Equal(person.GetProperty("@id").GetString(), page.GetProperty("author").GetProperty("@id").GetString());
+
+		var published = page.GetProperty("datePublished").GetString();
+		var modified = page.GetProperty("dateModified").GetString();
+		Assert.Equal(source.FrontMatter["date"]?.ToString(), published);
+		Assert.Equal(source.FrontMatter["last_modified_at"]?.ToString(), modified);
+		Assert.True(DateOnly.ParseExact(published!, "yyyy-MM-dd") <= DateOnly.ParseExact(modified!, "yyyy-MM-dd"));
+		Assert.Equal(modified, document.QuerySelector(".byline time")?.GetAttribute("datetime"));
 	}
 
 	[Fact(DisplayName = "The about page describes the practitioner as a person, which is what an author lookup needs")]

@@ -22,7 +22,7 @@
 {%- include footer.html -%}
 {%- include schema-business.html -%}
 {%- include schema-person.html -%}
-{%- if page.schema_condition %}{% include schema-webpage.html %}{% endif -%}
+{%- if page.byline or page.schema_condition %}{% include schema-webpage.html %}{% endif -%}
 {%- if page.ref and page.ref != "home" %}{% include schema-breadcrumb.html %}{% endif -%}
 <script>
   document.querySelectorAll('button[data-email-reversed]').forEach(function (button) {

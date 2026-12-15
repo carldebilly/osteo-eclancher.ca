@@ -3,12 +3,12 @@ ref: chronic-pain
 permalink: /maladies-chroniques/douleur-dos-nuque/
 parent_ref: chronic
 title: "Douleur chronique, mal de dos et de nuque"
-seo_title: "Mal de dos et de nuque · Ostéopathie à Verdun"
+seo_title: "Mal de dos chronique et douleur cervicale · Ostéopathie à Verdun"
 description: "Dos douloureux, nuque raide, tensions qui durent ? Une séance d’ostéopathie à Verdun, adaptée à vos gestes du quotidien. Consultez les disponibilités."
 eyebrow: "Retrouver de l’aisance au quotidien"
 lead: "Tourner la tête, rester assis, porter les courses : quand la douleur s’installe, les petits gestes prennent de la place. Partons de ce qui compte pour vous."
 date: 2026-11-05
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-14
 byline: true
 ---
 
@@ -41,6 +41,8 @@ J’utilise très rarement les techniques qui provoquent un craquement, et il es
 À la fin, je vous laisse quelques repères pour la semaine, en lien avec les mouvements et les positions abordés. Nous discutons de ce que vous avez ressenti et de l’intérêt d’une suite. Si rien ne change pour vous, je vous le dirai plutôt que de vous faire revenir sans raison.
 
 Si votre sensibilité au toucher ou votre fatigue prend beaucoup de place, la page [ostéopathie et fibromyalgie](/maladies-chroniques/fibromyalgie/) décrit plus précisément les adaptations possibles. Pour les tensions dans un contexte d’anxiété, consultez la page [anxiété, tensions et ostéopathie](/anxiete-et-tensions/).
+
+Pour une douleur au bas du dos qui persiste, j’explique aussi [ce que les études sur la lombalgie chronique permettent de conclure](/l-osteopathie/#recherche).
 
 ## Quand demander un avis médical ?
 

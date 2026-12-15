@@ -143,6 +143,8 @@ section.apropos .wrap{padding-top:88px;padding-bottom:88px;display:flex;gap:64px
 .prose{max-width:68ch;font-size:17px;line-height:1.78;color:var(--ink)}
 .prose h2{font-family:'EB Garamond',serif;font-weight:500;color:var(--blue);font-size:clamp(26px,3vw,34px);line-height:1.2;margin:52px 0 16px}
 .prose h2:first-child{margin-top:0}
+/* Leave room for the sticky header when following a section link. */
+.prose h2[id]{scroll-margin-top:7rem}
 .prose h3{font-family:'EB Garamond',serif;font-weight:600;color:var(--blue);font-size:22px;margin:36px 0 10px}
 .prose p{margin:0 0 18px;color:var(--muted)}
 .prose strong{color:var(--ink);font-weight:600}

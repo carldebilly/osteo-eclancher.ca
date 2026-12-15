@@ -4,11 +4,11 @@ permalink: /en/chronic-conditions/fibromyalgia/montreal-resources/
 parent_ref: fibromyalgia
 title: "Fibromyalgia in Montréal: where to find help"
 seo_title: "Fibromyalgia in Montréal · support and resources"
-description: "Associations, the 811 helpline and public resources for people living with fibromyalgia in Montréal. An orientation page, not an offer of service."
+description: "Find a fibromyalgia support group in Montréal, check membership fees and learn which 811 option to call for health advice or support."
 eyebrow: "Resources"
 lead: "Most of the answers are not at an osteopath’s office. The organisations below do work that no practitioner replaces."
 date: 2026-09-07
-last_modified_at: 2026-09-07
+last_modified_at: 2026-12-15
 byline: true
 cta: false
 schema_condition:
@@ -23,14 +23,14 @@ faq:
       enough, and it is the fastest way to find out where you stand.
   - q: "What exactly is 811 for?"
     a: >
-      Info-Santé for a health question, Info-Social for distress, anxiety or simply needing to
-      talk. Both answer day and night, every day, in French and in English. For a life-threatening
-      emergency it is 911.
+      Choose option 1 for non-urgent health advice or option 2 for psychosocial support.
+      Both answer around the clock. Option 3 helps you submit a request to the Primary Care
+      Access Point during its own opening hours. In an emergency, call 911.
   - q: "Are these resources free?"
     a: >
-      811 is free, and so is gerermadouleur.ca. Association membership costs a few tens of dollars
-      a year and opens access to its activities. The fees shown on each organisation’s own site are
-      more current than this page.
+      Both 811 and Gérer ma douleur are free. Membership in the Association québécoise de la douleur
+      chronique is also free. Regular members of Fibromyalgie Montréal can pay once to join
+      for life. Check with the association for current membership and activity fees.
   - q: "Are you affiliated with these organisations?"
     a: >
       No. I am affiliated with none of them, I receive nothing for naming them, and none of them
@@ -41,7 +41,9 @@ faq:
 
 Fibromyalgie Montréal, also called the Association de la fibromyalgie de la région de l’Île-de-Montréal, is the reference organisation for the area. It sits at 911 rue Jean-Talon Est, suite 224, and answers at 438 496-7448. Its site is [fibromyalgiemontreal.ca](https://www.fibromyalgiemontreal.ca/), in French.
 
-What it offers, according to its own pages: support groups, a pain-management programme, workshops and talks, adapted activities such as yoga, Pilates and meditation, and documentation. Regular membership costs around thirty dollars a year and is reserved for people living with fibromyalgia; other categories exist for family members and organisations.
+You can join a support group, take a pain management programme or attend workshops, talks and adapted activities such as yoga.
+
+Fibromyalgie Montréal currently offers lifetime membership to regular members living with fibromyalgia. Separate terms apply to relatives and organisations. Check [membership categories and current fees](https://www.fibromyalgiemontreal.ca/boutique/create_account_step1.php?devenirmembre=1) before signing up.
 
 It is not a clinic and it does not replace medical care. Its value lies elsewhere: contact with people living the same thing, and structured self-management tools. No practitioner provides that.
 
@@ -53,13 +55,17 @@ That is where to find the association for your own region, if you are not in Mon
 
 ## Living with chronic pain, beyond fibromyalgia
 
-The Association québécoise de la douleur chronique addresses all pain that lasts, whatever its name. It runs a listening line, support groups in person and online, talks and documentation, and advocates with the authorities. Its site is [douleurquebec.ca](https://douleurquebec.ca/).
+The [Association québécoise de la douleur chronique](https://douleurquebec.ca/) offers a helpline, in-person and online support groups, talks and information. [Membership is free and open to everyone](https://douleurquebec.ca/devenir-membre/).
 
-[gerermadouleur.ca](https://gerermadouleur.ca/) is the resource people know least and are most surprised by. Free, bilingual and Québec-made, it brings together the Réseau québécois de recherche sur la douleur, a teaching chair at Université Laval, Université TÉLUQ, the Association québécoise de la douleur chronique and the Société québécoise de la douleur. It hosts a self-management programme you follow at home, at your own pace.
+[Gérer ma douleur](https://gerermadouleur.ca/) offers free resources in French and English. You can work through the *Agir pour moi* self-management programme at home at your own pace.
 
-## Talking to someone right now: 811
+## Which 811 option should I choose?
 
-811 is free and answers day and night, every day of the year. Two services live there: Info-Santé for a health question, and Info-Social for psychological distress, anxiety, or simply needing to talk. The service is available in English.
+Calls to 811 are free. The first two services answer in English and French around the clock, every day.
+
+- **Option 1, Info-Santé.** A nurse can answer non-urgent health questions.
+- **Option 2, Info-Social.** You can speak to a professional if you feel anxious or distressed.
+- **Option 3, [Primary Care Access Point](https://www.quebec.ca/en/health/finding-a-resource/primary-care-access-point).** Staff can help you request a callback if you have neither a family doctor nor a primary care nurse practitioner, or if you receive care from a group of family doctors collectively. Telephone assistance is available from 8 a.m. to 8 p.m. Monday to Friday and from 8 a.m. to 4 p.m. on weekends and public holidays.
 
 Info-Social covers every region of Québec except the Cree Territory of James Bay and Nunavik. You reach it from a landline or from a mobile with a Québec number, and a relay service exists for people who are deaf or hard of hearing.
 
@@ -69,7 +75,7 @@ For a life-threatening emergency it is 911, not 811.
 
 In 2021 the ministère de la Santé et des Services sociaux published a document titled *Algorithme de prise en charge de la fibromyalgie*, available from the [ministry’s publications](https://publications.msss.gouv.qc.ca/msss/document-001056/). It is in French.
 
-Its interest for you is not medical but practical: it is the document your family physician is meant to work from. Knowing a pathway exists, and being able to name it in an appointment, changes the conversation.
+You can use this document to prepare a question for your doctor. For instance, if fatigue limits your activities, what options could you explore together?
 
 ## My connection to these organisations
 

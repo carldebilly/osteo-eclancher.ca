@@ -3,12 +3,12 @@ ref: chronic-pain
 permalink: /en/chronic-conditions/back-neck-pain/
 parent_ref: chronic
 title: "Chronic pain, back pain and neck pain"
-seo_title: "Back and neck pain · Osteopathy in Verdun"
+seo_title: "Chronic back and neck pain · Osteopathy in Verdun"
 description: "An aching back, a stiff neck, tension that lingers? Osteopathy in Verdun adapted to your everyday movements. Check availability and book online."
 eyebrow: "More ease in everyday movements"
 lead: "Turning your head, sitting, carrying groceries: when pain lingers, small movements take up space. Let us start with what matters to you."
 date: 2026-11-05
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-14
 byline: true
 ---
 
@@ -41,6 +41,8 @@ I very rarely use techniques that produce a cracking sound, and we can often avo
 At the end, I leave you with a few practical pointers for the week, related to the movements and positions we discussed. We talk about your experience and whether further appointments are worthwhile. If nothing changes for you, I will say so rather than ask you to return without a reason.
 
 If touch sensitivity or fatigue is a major concern, the [osteopathy and fibromyalgia page](/en/chronic-conditions/fibromyalgia/) explains possible adaptations in more detail. For tension in the context of anxiety, see [anxiety, tension and osteopathy](/en/anxiety-and-tension/).
+
+If your lower back pain persists, you can also read [what the research says about chronic low back pain](/en/osteopathy/#research).
 
 ## When should you seek medical advice?
 
