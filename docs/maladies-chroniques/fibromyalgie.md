@@ -4,11 +4,11 @@ permalink: /maladies-chroniques/fibromyalgie/
 parent_ref: chronic
 title: "Ostéopathie et fibromyalgie"
 seo_title: "Ostéopathie et fibromyalgie à Verdun · Julien Éclancher"
-description: "Séances d’ostéopathie douces à Verdun, adaptées à la sensibilité au toucher et à la fatigue. Découvrez le déroulement et réservez à votre rythme."
+description: "Vous vivez avec la fibromyalgie ? Découvrez les traitements recommandés, les limites de l’ostéopathie et le déroulement d’une séance à Verdun."
 eyebrow: "Comprendre la consultation"
-lead: "Quand le toucher est déjà douloureux, prendre rendez-vous peut demander de la confiance. Voici comment nous pouvons adapter la séance à ce que vous pouvez recevoir ce jour-là."
+lead: "Quand on vit avec la fibromyalgie et que le toucher fait déjà mal, prendre rendez-vous peut demander de la confiance. Voici comment nous pouvons adapter la séance à ce que vous pouvez recevoir ce jour-là."
 date: 2026-09-06
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-15
 byline: true
 ---
 
@@ -68,6 +68,22 @@ Nous faisons le point sur votre expérience et sur la pertinence d’une suite. 
 ## L’ostéopathie est-elle un traitement de la fibromyalgie ?
 
 **L’ostéopathie n’est pas un traitement de la fibromyalgie** et ne remplace pas votre suivi médical. Je ne pose pas de diagnostic médical et ne propose aucune modification de votre médication ou des soins prescrits. Aucun résultat ni nombre de séances n’est promis.
+
+## Quels traitements sont recommandés pour la fibromyalgie ? {#traitements}
+
+**L’exercice physique adapté est la seule intervention qui reçoit une recommandation forte** dans les [recommandations européennes de l’EULAR](https://pubmed.ncbi.nlm.nih.gov/27377815/). Les auteurs conseillent d’abord de bien comprendre la maladie et de privilégier les approches sans médicaments.
+
+Pour choisir avec votre équipe soignante comment soulager les symptômes de la fibromyalgie, pensez à ce qui vous manque le plus. Marcher jusqu’au parc, dormir plus longtemps ou avoir encore de l’énergie après le travail ? Si les symptômes persistent, votre équipe peut aussi discuter avec vous d’un soutien psychologique, de médicaments pour la douleur ou le sommeil, ou d’un programme de réadaptation.
+
+Si vous cherchez un groupe de soutien ou des outils pour mieux vivre avec la douleur, j’ai rassemblé des [ressources sur la fibromyalgie à Montréal](/maladies-chroniques/fibromyalgie/ressources-montreal/).
+
+## Que disent les études sur l’ostéopathie et la fibromyalgie ?
+
+Une [revue systématique publiée en octobre 2026](https://pubmed.ncbi.nlm.nih.gov/42979349/) a réuni six études portant sur 258 personnes. Dans plusieurs études, les participants se sentaient mieux après les séances. Seules deux études ont toutefois relevé une différence entre les groupes comparés.
+
+Pourquoi cette distinction compte-t-elle ? Si votre douleur diminue pendant que vous poursuivez vos traitements habituels, il est difficile de savoir quelle part du changement tient aux séances. Les études étaient petites et les méthodes variaient. **Le niveau de certitude reste faible.**
+
+Vous pouvez aussi lire [ce que les études disent du relâchement myofascial](/l-osteopathie/#recherche), une technique étudiée séparément.
 
 ## Consulter à Verdun
 

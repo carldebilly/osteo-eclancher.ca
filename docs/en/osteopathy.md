@@ -2,12 +2,12 @@
 ref: osteopathy
 permalink: /en/osteopathy/
 title: "Osteopathy: where it comes from and what is known"
-seo_title: "Osteopathy: origins, status in Québec, research"
-description: "Where osteopathy comes from, how it differs from an American osteopathic physician, its legal status in Québec, and what the research shows, without flattery."
+seo_title: "Osteopathy in Québec · Professional regulation and research"
+description: "Is osteopathy regulated in Québec? Read about the proposed changes and what studies tell us about low back pain and fibromyalgia."
 eyebrow: "Going further"
 lead: "This page is for the person who wants to know what all of this rests on before booking. It holds what I can support and what I cannot."
 date: 2026-09-07
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 byline: true
 ---
 
@@ -29,26 +29,26 @@ This is the most common confusion, and it comes from English-language sources.
 
 In the United States, a *Doctor of Osteopathic Medicine*, abbreviated D.O., is a full physician. Four years of medical school, a residency, prescribing rights, surgery, hospital practice, exactly as an M.D. does. The two degrees are equivalent under American law.
 
-In Québec, an osteopath is a manual therapist. No medical licence, no prescribing, no medical diagnosis, no practice inside the public system. The word is the same, the role is not.
+In Québec, I practise manual therapy. My osteopathy training does not authorize me to prescribe medication or make a medical diagnosis.
 
 So when a search in English brings back impressive material about osteopathy in hospital medicine, it is not describing what I do.
 
-## Where the profession stands in Québec
+## Will Québec create a professional order for osteopaths? {#regulation}
 
-Osteopathy is not yet a regulated profession here. There is no professional order, no reserved title and no compulsory university programme. Anyone may currently advertise themselves as an osteopath.
+As of December 2026, no professional order regulates osteopaths in Québec. The title of osteopath is not yet reserved. The government plans to bring osteopaths into an existing order.
 
-That is changing. On 25 March 2026 the government announced that osteopathy would become the province’s 57th regulated profession. On 16 June it specified that osteopaths would be integrated into the [Ordre des chiropraticiens du Québec](https://www.ordredeschiropraticiens.ca/) rather than forming a separate order. The transition rules, the timeline and the fate of the current titles are still to be determined.
+On [March 25, 2026](https://www.quebec.ca/nouvelles/actualites/details/une-57e-profession-sera-encadree-le-ministre-boulet-annonce-lintegration-des-osteopathes-au-systeme-professionnel-69354), Québec announced that osteopathy would become its 57th regulated profession. On [June 16](https://www.quebec.ca/nouvelles/actualites/details/encadrement-des-professions-le-gouvernement-pose-un-nouveau-geste-pour-mieux-reconnaitre-les-competences-en-sante-71189), it named the Ordre des chiropraticiens du Québec as the order that would welcome osteopaths.
 
-Until then, what governs me is RITMA membership: a code of ethics, admission criteria, professional liability insurance and a complaints process. That is less than a professional order, and I would rather write it than let you assume otherwise.
+[Ostéopathie Québec](https://www.osteopathiequebec.ca/fr/encadrement-de-la-profession-osteopathes) expects the transition committee and its subcommittees to spend 12 to 18 months developing the rules. The effective date, admission criteria and arrangements for interns have yet to be confirmed.
 
-## What the research shows
+As a RITMA member, I follow its code of ethics. The association sets admission criteria and has a complaints process. For insurance purposes, my receipts still show my title of osteopathy intern. Here is [what to ask your insurer](/en/fees-and-insurance/).
 
-Three things, in order of strength.
+## What the research shows {#research}
 
-**For chronic low back pain the evidence is the most developed.** A 2026 systematic review and meta-analysis pooled seven trials and about 378 participants. It reports a reduction in pain of 1.3 points on a 10-point scale against sham or no treatment, with a level of certainty its authors call moderate, and no serious adverse event attributed. They conclude the approach holds up as a low-risk adjunct. Three limits, which they name themselves: the effect is short-term, six weeks at most, the sample is small, and 1.3 points out of 10 is a real but modest improvement. [Reference](https://pubmed.ncbi.nlm.nih.gov/42136223/).
+**Chronic low back pain.** A [2026 review of low back pain](https://pubmed.ncbi.nlm.nih.gov/42136223/) included seven trials with about 378 participants. Across the five trials pooled for pain, people receiving osteopathic care reported an average of 1.3 points less pain on a 10-point scale than the comparison groups over a period of up to six weeks. The authors rated the certainty of this finding as moderate. Few trials reported on side effects.
 
-**For fibromyalgia, the reference guideline does not put me first.** The European recommendation published in 2017 by EULAR retains only one approach with a strong recommendation, adapted physical exercise. All the others, manual approaches included, are graded more weakly. [Reference](https://pubmed.ncbi.nlm.nih.gov/27377815/).
+**Fibromyalgia.** Exercise is the only therapy that received a strong recommendation in the [European EULAR guidelines](https://pubmed.ncbi.nlm.nih.gov/27377815/). For osteopathy, an [October 2026 review](https://pubmed.ncbi.nlm.nih.gov/42979349/) found that the evidence was too uncertain to establish effectiveness. I explain [fibromyalgia care options](/en/chronic-conditions/fibromyalgia/#treatments) and how a session might fit into your care.
 
-**One technique is an exception, in a precise sense.** A 2021 systematic review grants myofascial release a moderate level of evidence on pain, sleep and quality of life in fibromyalgia, across six studies and 279 participants, compared with sham or no treatment. Its authors add that trials comparing the approach with other manual care are missing: nobody has shown it does better than another pair of hands. [Reference](https://pubmed.ncbi.nlm.nih.gov/34507243/).
+**Myofascial release.** Researchers have also studied this hands-on technique separately. A [2021 review](https://pubmed.ncbi.nlm.nih.gov/34507243/) reported encouraging results for pain, some aspects of sleep and quality of life in people living with fibromyalgia. A [March 2026 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/41207644/) of ten studies reported less pain with myofascial release. The techniques, their intensity and the length of sessions varied between studies.
 
-What I take from that, and what I will tell you in session if you ask: osteopathy has a place as an adjunct, at low risk, with measured effects that are real and modest. Not as a first line, not as a substitute, and not with certainties the literature does not contain.
+These findings cannot predict how you will feel. If you want to try a session alongside your medical care, I suggest we choose a movement that matters to you, such as getting up from a chair, and see together what changes.

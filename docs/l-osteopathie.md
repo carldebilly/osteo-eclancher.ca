@@ -2,12 +2,12 @@
 ref: osteopathy
 permalink: /l-osteopathie/
 title: "L’ostéopathie, d’où elle vient et ce qu’on en sait"
-seo_title: "L’ostéopathie : origine, statut au Québec, recherche"
-description: "L’origine de l’ostéopathie, la différence avec un médecin ostéopathe américain, son statut légal au Québec et l’état de la recherche, sans complaisance."
+seo_title: "Ostéopathie au Québec · Ordre professionnel et recherche"
+description: "Où en est l’encadrement des ostéopathes au Québec ? Découvrez les démarches en cours et les études sur la lombalgie et la fibromyalgie."
 eyebrow: "Pour aller plus loin"
 lead: "Cette page est pour la personne qui veut savoir sur quoi tout cela repose avant de prendre rendez-vous. Elle contient ce que je peux appuyer et ce que je ne peux pas."
 date: 2026-09-07
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 byline: true
 ---
 
@@ -29,26 +29,26 @@ C’est la confusion la plus fréquente, et elle vient des sources en anglais.
 
 Aux États-Unis, un *Doctor of Osteopathic Medicine*, abrégé D.O., est un médecin à part entière. Il fait quatre ans de médecine, une résidence, il prescrit, il opère, il exerce dans les hôpitaux exactement comme un M.D. Les deux diplômes sont équivalents devant la loi américaine.
 
-Au Québec, un ostéopathe est un thérapeute manuel. Il n’a pas de permis de médecine, il ne prescrit rien, il ne pose pas de diagnostic médical et il n’exerce pas dans le réseau public. Le mot est le même, la fonction n’a rien à voir.
+Au Québec, je pratique une thérapie manuelle. Mon titre en ostéopathie ne m’autorise ni à prescrire des médicaments ni à poser un diagnostic médical.
 
 Donc quand une recherche en anglais vous ramène des articles impressionnants sur l’ostéopathie en médecine hospitalière, ils ne parlent pas de ce que je fais.
 
-## Où en est la profession au Québec
+## Où en est la création d’un ordre professionnel des ostéopathes au Québec ? {#encadrement}
 
-L’ostéopathie n’est pas encore une profession réglementée. Il n’existe ni ordre professionnel, ni titre réservé, ni programme universitaire obligatoire. N’importe qui peut, aujourd’hui, s’annoncer ostéopathe.
+En décembre 2026, aucun ordre professionnel n’encadre encore les ostéopathes au Québec. Le titre d’ostéopathe n’est pas encore réservé. Le gouvernement a choisi de les intégrer à un ordre existant.
 
-Cela change. Le 25 mars 2026, le gouvernement a annoncé que l’ostéopathie deviendrait la 57e profession réglementée. Le 16 juin, il a précisé que les ostéopathes seraient intégrés à l’[Ordre des chiropraticiens du Québec](https://www.ordredeschiropraticiens.ca/) plutôt que de former un ordre distinct. Les règles de transition, l’échéancier et le sort des titres actuels restent à déterminer.
+Le [25 mars 2026](https://www.quebec.ca/nouvelles/actualites/details/une-57e-profession-sera-encadree-le-ministre-boulet-annonce-lintegration-des-osteopathes-au-systeme-professionnel-69354), Québec a annoncé que l’ostéopathie deviendrait la 57e profession réglementée. Le [16 juin](https://www.quebec.ca/nouvelles/actualites/details/encadrement-des-professions-le-gouvernement-pose-un-nouveau-geste-pour-mieux-reconnaitre-les-competences-en-sante-71189), il a désigné l’Ordre des chiropraticiens du Québec pour accueillir les ostéopathes.
 
-En attendant, ce qui m’encadre est l’adhésion au RITMA : un code de déontologie, des critères d’admission, une assurance de responsabilité professionnelle et un mécanisme de plainte. C’est moins qu’un ordre professionnel, et je préfère l’écrire que de laisser croire le contraire.
+[Ostéopathie Québec](https://www.osteopathiequebec.ca/fr/encadrement-de-la-profession-osteopathes) prévoit de 12 à 18 mois de travaux pour le comité de transition et ses sous-comités. Cette estimation concerne la préparation des règles. La date d’entrée en vigueur, les critères d’admission et les dispositions pour les internes restent à préciser.
 
-## Ce que dit la recherche
+Aujourd’hui, mon adhésion au RITMA m’engage à respecter son code de déontologie. L’association fixe des critères d’admission et prévoit un mécanisme de plainte. Pour vos assurances, c’est toujours mon titre d’interne qui figure sur mes reçus. Voici [quoi vérifier auprès de votre assureur](/tarifs-et-assurances/).
 
-Trois choses, dans l’ordre de solidité.
+## Ce que dit la recherche {#recherche}
 
-**Pour la lombalgie chronique, les preuves sont les plus développées.** Une revue systématique et méta-analyse de 2026 réunit sept essais et environ 378 participants. Elle rapporte une réduction de la douleur de 1,3 point sur une échelle de 10 comparée à un traitement simulé ou à l’absence de traitement, avec un niveau de certitude qualifié de modéré par ses auteurs, et aucun effet indésirable grave attribué. Ils concluent que l’approche se défend comme complément à faible risque. Trois limites, qu’ils nomment eux-mêmes : c’est un effet à court terme, six semaines au plus, l’échantillon est petit, et 1,3 point sur 10 est une amélioration réelle mais modeste. [Référence](https://pubmed.ncbi.nlm.nih.gov/42136223/).
+**Lombalgie chronique.** Une [revue de 2026 sur la douleur au bas du dos](https://pubmed.ncbi.nlm.nih.gov/42136223/) a retenu sept essais regroupant environ 378 personnes. Dans les cinq essais réunis pour évaluer la douleur, la différence moyenne en faveur des soins ostéopathiques était de 1,3 point sur 10 à court terme, jusqu’à six semaines. Les auteurs jugent le degré de certitude modéré. Peu d’essais ont documenté les effets indésirables.
 
-**Pour la fibromyalgie, la recommandation de référence ne me met pas au premier rang.** La recommandation européenne publiée en 2017 par l’EULAR ne retient qu’une seule approche avec un niveau de recommandation fort, l’exercice physique adapté. Toutes les autres, approches manuelles comprises, y sont évaluées plus faiblement. [Référence](https://pubmed.ncbi.nlm.nih.gov/27377815/).
+**Fibromyalgie.** L’exercice physique est la seule approche qui reçoit une recommandation forte dans les [recommandations européennes de l’EULAR](https://pubmed.ncbi.nlm.nih.gov/27377815/). Pour l’ostéopathie, la [revue d’octobre 2026](https://pubmed.ncbi.nlm.nih.gov/42979349/) conclut que les données sont encore trop incertaines pour établir son efficacité. J’explique [les options de soins pour la fibromyalgie](/maladies-chroniques/fibromyalgie/#traitements) et la place que peut prendre une séance dans votre suivi.
 
-**Une technique fait exception, dans un sens précis.** Une revue systématique de 2021 accorde au relâchement myofascial un niveau de preuve modéré sur la douleur, le sommeil et la qualité de vie dans la fibromyalgie, sur six études et 279 participants, en comparaison d’un traitement simulé ou d’aucun traitement. Ses auteurs ajoutent qu’il manque des essais comparant l’approche à d’autres soins manuels : personne n’a montré qu’elle fasse mieux qu’une autre paire de mains. [Référence](https://pubmed.ncbi.nlm.nih.gov/34507243/).
+**Relâchement myofascial.** Cette technique manuelle a aussi été étudiée séparément. Une [revue de 2021](https://pubmed.ncbi.nlm.nih.gov/34507243/) rapporte des résultats encourageants sur la douleur, certains aspects du sommeil et la qualité de vie chez les personnes vivant avec la fibromyalgie. Une [méta-analyse de mars 2026](https://pubmed.ncbi.nlm.nih.gov/41207644/) portant sur dix études rapporte une diminution de la douleur avec le relâchement myofascial. Les techniques, leur intensité et la durée des séances variaient entre les études.
 
-Ce que j’en retiens, et ce que je vous dirai en séance si vous posez la question : l’ostéopathie a sa place comme complément, à faible risque, avec des effets mesurés qui sont réels et modestes. Pas comme première ligne, pas comme substitut, et pas avec des certitudes que la littérature ne contient pas.
+Ces résultats ne permettent pas de prédire ce que vous ressentirez. Si vous souhaitez essayer une séance en complément de votre suivi médical, je vous propose de choisir un geste qui compte pour vous, comme vous lever d’une chaise, puis de voir ensemble ce qui change.

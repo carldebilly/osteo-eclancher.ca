@@ -4,11 +4,11 @@ permalink: /en/fees-and-insurance/
 nav_order: 3
 nav_label: "Fees and insurance"
 title: "Fees, receipts and insurance"
-seo_title: "Fees and insurance · Osteopath in Verdun"
-description: "Session length, RITMA receipts, insurance reimbursement and cancellation for osteopathy consultations in Verdun (Montréal)."
+seo_title: "Osteopathy in Verdun · Fees, insurance and RITMA receipts"
+description: "Will your insurance cover osteopathy? Find out what to ask about an intern’s RITMA receipts and how to check fees for a session in Verdun."
 eyebrow: "Practical"
 lead: "What to know before a first visit: how long, how to pay, receipts, and the reimbursement question, which is worth a phone call to your insurer."
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 ---
 
 ## The session
@@ -25,11 +25,11 @@ Fees are shown on the booking page, when you pick your time slot. They are alway
 
 Payment is made at the end of the consultation, at the clinic. All cards are accepted. If you pay cash, please bring the exact amount.
 
-## Receipts and insurance
+## Will my insurance cover osteopathy sessions? {#receipts-and-insurance}
 
 I issue a receipt under **RITMA membership number 11364**, usable with insurers who recognise that association. I do not bill insurers directly: you pay, you get your receipt, you submit it yourself.
 
-One point matters here: my current title is **osteopathy intern**. Some insurers reimburse receipts issued under that title, others do not, and this depends neither on me nor on the clinic.
+I am an [osteopathy intern](/en/about/). Even if your plan covers osteopathy, reimbursement can depend on the practitioner’s title. [RITMA explains how this works for interns](https://www.ritma.ca/criteres-d-admission-osteopathie.php) in French.
 
 Before your first visit, one question to ask your insurer: **do you accept receipts from an osteopathy intern in good standing with RITMA?** That wording covers everything that matters. If the answer is no, you will know before paying rather than after, and it is worth asking again each year: plans change at renewal.
 

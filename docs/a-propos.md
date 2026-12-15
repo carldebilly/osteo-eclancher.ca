@@ -8,7 +8,7 @@ seo_title: "Julien Éclancher, ostéopathe à Verdun · Parcours"
 description: "Le parcours de Julien Éclancher, interne en ostéopathie à Verdun (Montréal) : formation à l’IEOQ, membre RITMA 11364, mémoire consacré à la fibromyalgie."
 eyebrow: "Qui je suis"
 lead: "Je pratique à la clinique Hakini, rue Wellington, à Verdun. Voici mon parcours, mon titre exact et ce que cela implique pour vous."
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 faq:
   - q: "Que veut dire « interne en ostéopathie » ?"
     a: >
@@ -43,9 +43,11 @@ Une précision qui a des conséquences concrètes : tous les assureurs ne rembo
 
 ## Où va la profession
 
-Le 25 mars 2026, le gouvernement du Québec a annoncé que l’ostéopathie deviendrait la 57e profession réglementée. Le 16 juin, il a précisé que les ostéopathes seraient intégrés à l’[Ordre des chiropraticiens du Québec](https://www.ordredeschiropraticiens.ca/) plutôt que de former un ordre distinct.
+Le [25 mars 2026](https://www.quebec.ca/nouvelles/actualites/details/une-57e-profession-sera-encadree-le-ministre-boulet-annonce-lintegration-des-osteopathes-au-systeme-professionnel-69354), Québec a annoncé son intention de faire de l’ostéopathie la 57e profession réglementée. Le [16 juin](https://www.quebec.ca/nouvelles/actualites/details/encadrement-des-professions-le-gouvernement-pose-un-nouveau-geste-pour-mieux-reconnaitre-les-competences-en-sante-71189), le gouvernement a précisé qu’il prévoyait d’intégrer les ostéopathes à l’Ordre des chiropraticiens du Québec.
 
-Ce que cela changera pour moi n’est pas encore établi. Les règles de transition, l’échéancier et le sort du titre d’interne en ostéopathie restent à déterminer par les travaux en cours. D’ici là, c’est le code de déontologie du RITMA qui encadre ma pratique.
+Selon [Ostéopathie Québec](https://www.osteopathiequebec.ca/fr/encadrement-de-la-profession-osteopathes), les travaux du comité de transition et de ses sous-comités devraient durer de 12 à 18 mois. La date d’entrée en vigueur, les critères d’admission et les règles qui s’appliqueront aux internes restent à préciser.
+
+Pour l’instant, je suis toujours interne en ostéopathie et le code de déontologie du RITMA encadre ma pratique. Vous pouvez suivre [l’évolution de l’encadrement de l’ostéopathie au Québec](/l-osteopathie/#encadrement).
 
 ## Un mémoire consacré à la fibromyalgie
 

@@ -4,11 +4,11 @@ permalink: /en/chronic-conditions/fibromyalgia/
 parent_ref: chronic
 title: "Osteopathy and fibromyalgia"
 seo_title: "Osteopathy and fibromyalgia in Verdun · Julien Éclancher"
-description: "Gentle osteopathy sessions in Verdun, adapted to touch sensitivity and fatigue. Explore the approach and book at your own pace."
+description: "Living with fibromyalgia? Explore recommended treatments, the limits of osteopathy and how a session in Verdun can accommodate fatigue and sensitivity to touch."
 eyebrow: "Understanding an appointment"
-lead: "When touch already hurts, booking an appointment can take trust. Here is how we can adapt a session to what feels manageable that day."
+lead: "When you live with fibromyalgia and touch already hurts, booking an appointment can take trust. Here is how we can adapt a session to what feels manageable that day."
 date: 2026-09-06
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-15
 byline: true
 ---
 
@@ -68,6 +68,22 @@ We discuss your experience and whether further appointments are appropriate. **I
 ## Is osteopathy a treatment for fibromyalgia?
 
 **Osteopathy is not a treatment for fibromyalgia** and does not replace your medical care. I make no medical diagnosis and propose no changes to your medication or prescribed care. I promise neither results nor a set number of sessions.
+
+## Which treatments are recommended for fibromyalgia? {#treatments}
+
+**Exercise adapted to your abilities is the only therapy with a strong recommendation** in the [European EULAR guidelines](https://pubmed.ncbi.nlm.nih.gov/27377815/). The authors recommend starting with education about the condition and approaches that do not involve medication.
+
+When you and your care team discuss how to relieve fibromyalgia symptoms, think about what you miss most. Walking to the park, sleeping longer or having energy left after work? If symptoms persist, your care team may also discuss psychological support, medication for pain or sleep, or a rehabilitation programme with you.
+
+If you’re looking for a support group or tools to manage pain, I’ve gathered some [fibromyalgia resources in Montréal](/en/chronic-conditions/fibromyalgia/montreal-resources/).
+
+## What does the research say about osteopathy and fibromyalgia?
+
+An [October 2026 systematic review](https://pubmed.ncbi.nlm.nih.gov/42979349/) looked at six studies involving 258 people. In several studies, participants felt better after sessions. Only two studies found a difference between the groups being compared.
+
+Why does that distinction matter? If your pain eases while you continue your usual care, it’s hard to tell how much of the change came from the sessions. The studies were small and the methods varied. **The certainty of the evidence remains low.**
+
+You can also read [what studies say about myofascial release](/en/osteopathy/#research), a technique researchers have studied separately.
 
 ## Appointments in Verdun
 

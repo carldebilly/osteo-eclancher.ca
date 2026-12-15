@@ -2,16 +2,16 @@
 ref: anxiety
 permalink: /anxiete-et-tensions/
 title: "Anxiété, tensions et ostéopathie"
-seo_title: "Anxiété et tensions · Consultation en ostéopathie à Verdun"
+seo_title: "Ostéopathie et anxiété à Verdun · Tensions musculaires"
 description: "Mâchoire serrée, nuque raide, épaules tendues ? Séance d’ostéopathie douce à Verdun, centrée sur les tensions physiques, à votre rythme."
 eyebrow: "Comprendre la consultation"
 lead: "Mâchoire serrée, nuque raide, épaules tendues ? Une séance commence par vous écouter, puis par convenir ensemble des gestes et du rythme."
 date: 2026-11-05
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-14
 byline: true
 ---
 
-## Quand les tensions prennent de la place
+## Comment se manifestent les tensions musculaires liées au stress ? {#quand-les-tensions-prennent-de-la-place}
 
 La mâchoire reste serrée, la nuque est raide, les épaules remontent sans qu’on s’en rende compte. Certaines personnes qui vivent de l’anxiété décrivent aussi une respiration courte ou un sommeil difficile. Ces sensations peuvent avoir plusieurs causes ; elles ne suffisent pas à identifier un trouble anxieux.
 

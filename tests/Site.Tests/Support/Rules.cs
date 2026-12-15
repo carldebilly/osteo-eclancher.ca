@@ -180,6 +180,7 @@ internal static class Rules
 		"111.wales.nhs.uk",
 		// The professional order osteopaths are being integrated into
 		"www.ordredeschiropraticiens.ca",
+		"www.osteopathiequebec.ca",
 		// Sources the osteopathy page rests on: the digitised 1910 book and the studies it cites
 		"wellcomecollection.org",
 		"pubmed.ncbi.nlm.nih.gov",

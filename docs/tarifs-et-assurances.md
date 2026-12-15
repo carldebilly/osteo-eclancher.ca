@@ -4,11 +4,11 @@ permalink: /tarifs-et-assurances/
 nav_order: 3
 nav_label: "Tarifs et assurances"
 title: "Tarifs, reçus et assurances"
-seo_title: "Tarifs et assurances · Ostéopathe à Verdun"
-description: "Durée des séances, reçus RITMA, remboursement par les assurances et annulation pour les consultations d’ostéopathie à Verdun (Montréal)."
+seo_title: "Ostéopathie à Verdun · Tarifs, assurances et reçus RITMA"
+description: "Votre assurance rembourse-t-elle l’ostéopathie ? Vérifiez les reçus RITMA d’un interne, le tarif et les modalités de consultation à Verdun."
 eyebrow: "Pratique"
 lead: "Ce qu’il faut savoir avant une première visite : la durée, le paiement, les reçus, et la question du remboursement, qui mérite un appel à votre assureur."
-last_modified_at: 2026-09-11
+last_modified_at: 2026-12-14
 ---
 
 ## La séance
@@ -25,11 +25,11 @@ Les tarifs sont affichés sur la page de réservation, au moment de choisir votr
 
 Le paiement se fait à la fin de la consultation, à la clinique. Toutes les cartes sont acceptées. Si vous payez en argent comptant, prévoyez le montant exact.
 
-## Reçus et assurances
+## Mon assurance rembourse-t-elle les séances d’ostéopathie ? {#reçus-et-assurances}
 
 J’émets un reçu au nom du **RITMA, numéro de membre 11364**, utilisable auprès des assureurs qui reconnaissent cette association. Je ne fais pas de facturation directe : vous payez, vous recevez votre reçu, vous le soumettez vous-même.
 
-Un point important : mon titre actuel est celui d’**interne en ostéopathie**. Certains assureurs remboursent les reçus émis à ce titre, d’autres non, et cela ne dépend ni de moi ni de la clinique.
+Je suis [interne en ostéopathie](/a-propos/). Même si votre contrat couvre l’ostéopathie, le remboursement dépend aussi du titre du praticien. Le [RITMA explique les conditions applicables aux internes](https://www.ritma.ca/criteres-d-admission-osteopathie.php).
 
 Avant votre première visite, une seule question à poser à votre assureur : **acceptez-vous les reçus d’un interne en ostéopathie membre en règle du RITMA ?** Cette formulation couvre tout ce qui compte. Si la réponse est non, vous le saurez avant d’avoir payé plutôt qu’après, et c’est une question à reposer chaque année : les régimes changent au renouvellement.
 
